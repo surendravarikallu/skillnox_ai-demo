@@ -1,6 +1,6 @@
 # SkillNox AI - Public Demo Version
 
-This is a **standalone, safe, and public-ready demo** of the [SkillNox AI](https://skillnox.ai) platform. This version is designed to showcase the core user experience and flow without requiring a backend or exposing sensitive logic.
+This is a **standalone, safe, and public-ready demo** of the [SkillNox AI](https://skillnoxai.kitaghire.in) platform. This version is designed to showcase the core user experience and flow without requiring a backend or exposing sensitive logic.
 
 ## 🚀 Experience the Flow
 
